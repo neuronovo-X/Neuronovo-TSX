@@ -1,0 +1,30 @@
+{
+  "name": "neuronovo-trx-video-engine",
+  "version": "1.0.0",
+  "private": false,
+  "description": "НЕЙРОНОВО.РФ: Remotion и FFmpeg движок для рендера видео из TSX в MP4, WebM и MOV.",
+  "main": "dist/render.js",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "tsc",
+    "render": "node dist/render.js"
+  },
+  "overrides": {
+    "postcss": "^8.5.10"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.452",
+    "@remotion/cli": "^4.0.452",
+    "@remotion/renderer": "^4.0.452",
+    "neuronovo-trx": "file:..",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "^4.0.452"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "neuronovo-trx",
+  "version": "1.0.0",
+  "private": false,
+  "description": "НЕЙРОНОВО.РФ: Windows-friendly TSX video render engine на Remotion и FFmpeg.",
+  "scripts": {
+    "install:engine": "npm --prefix video-engine install",
+    "build": "npm --prefix video-engine run build",
+    "studio": "npm --prefix video-engine run dev",
+    "render": "npm --prefix video-engine run render --"
+  },
+  "keywords": [
+    "neuronovo",
+    "remotion",
+    "ffmpeg",
+    "tsx",
+    "video-render"
+  ],
+  "author": "НЕЙРОНОВО.РФ",
+  "license": "MIT"
+}
